@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Recipe Finder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <h1>🍴 Smart Recipe Finder</h1>
+    <p>Your Daily Cooking Partner</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Recipes</a></li>
+        <li><a href="#">Favorites</a></li>
+    </ul>
+</nav>
+<section>
+    <h2>Search Recipes</h2>
+    <input type="text" id="searchInput" placeholder="Enter ingredient">
+    <h3>Categories</h3>
+    <label><input type="checkbox" value="Breakfast" class="catCheck"> Breakfast</label>
+    <label><input type="checkbox" value="Lunch" class="catCheck"> Lunch</label>
+    <label><input type="checkbox" value="Dessert" class="catCheck"> Dessert</label>
+    <br><br>
+    <button onclick="searchRecipe()">Search</button>
+    <p id="message"></p>
+</section>
+<section>
+    <h2>Recipe Results</h2>
+    <div id="recipeContainer"></div>
+</section>
+<section>
+    <h2>Favorite Recipes</h2>
+    <div id="favoriteContainer"></div>
+</section>
+
+<footer>
+    <p>© 2026 Recipe Finder | Contact: recipeislamabad@email.com</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
